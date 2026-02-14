@@ -1,0 +1,8 @@
+a simple script that gets repository data from sid.ir and saved data in a xlsx file
+
+
+how to run:
+1-install node js from : https://nodejs.org/en/download
+2-open project folder in terminal
+3-run command "npm install" in terminal
+4-run node "index.js" in terminal 
